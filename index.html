@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz MININT 2026 Prepara-te para o Concurso</title>
+   <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="kicker">República de Angola · Ministério do Interior</div>
+  <h1>Quiz de Preparação — Concurso MININT 2026</h1>
+  <p>Prova escrita: conteúdo programático + estrutura e dirigentes do Ministério</p>
+</div>
+
+<main>
+
+  <!-- ============ SETUP SCREEN ============ -->
+  <div id="setup-screen">
+    <div class="card">
+      <h2>Escolhe os temas a estudar</h2>
+      <p class="sub">Seleciona uma ou mais categorias. As respostas sobre titulares e dirigentes refletem a informação disponível publicamente em agosto de 2026 — cargos governamentais podem mudar por exoneração ou nomeação presidencial.</p>
+      <div class="cat-grid" id="cat-grid"></div>
+
+      <div class="setup-row">
+        <span>Número de perguntas</span>
+        <select id="num-questions">
+          <option value="10">10</option>
+          <option value="20">20</option>
+          <option value="30">30</option>
+          <option value="all" selected>Todas (máximo)</option>
+        </select>
+      </div>
+
+      <button class="btn btn-gold" id="start-btn">Começar o quiz</button>
+    </div>
+  </div>
+
+  <!-- ============ QUIZ SCREEN ============ -->
+  <div id="quiz-screen">
+    <div class="progress-wrap">
+      <span id="progress-text">Pergunta 1 de 50</span>
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      <span class="score-pill" id="score-pill">0 ✓</span>
+    </div>
+
+    <div class="card">
+      <span class="cat-tag" id="q-cat">Categoria</span>
+      <p class="question-text" id="q-text">Pergunta...</p>
+      <div class="options" id="q-options"></div>
+      <div class="explain" id="q-explain"></div>
+    </div>
+
+    <div class="quiz-footer">
+      <button class="btn btn-gold" id="next-btn" disabled>Próxima pergunta</button>
+    </div>
+  </div>
+
+  <!-- ============ RESULT SCREEN ============ -->
+  <div id="result-screen">
+    <div class="card">
+      <h2>Resultado</h2>
+      <div class="score-big" id="final-score">0 / 0</div>
+      <div class="score-label" id="final-pct">0% de acertos</div>
+      <div class="result-actions">
+        <button class="btn btn-outline" id="review-btn">Rever erros</button>
+        <button class="btn btn-gold" id="restart-btn">Repetir quiz</button>
+      </div>
+    </div>
+    <div class="card hidden" id="review-card">
+      <h2>Perguntas a rever</h2>
+      <div id="review-list"></div>
+    </div>
+  </div>
+
+</main>
+
+<footer>
+  Fontes: portal candidaturas.minint.ao · minint.gov.ao · governo.gov.ao · sic.gov.ao · sp.gov.ao · pna.gov.ao ·
+  Constituição da República de Angola (2010) · imprensa angolana (ANGOP, RNA, Novo Jornal). Guia de estudo pessoal — não é material oficial do concurso.
+</footer>
+
+<script src="js/script.js">
+
+</script>
+</body>
+</html>
